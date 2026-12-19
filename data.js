@@ -1,0 +1,343 @@
+window.TRIP_DATA = {
+  "updated": "2026-12-18 22:44",
+  "eur_usd": 1.0704,
+  "flights": [
+    {
+      "id": "atl_week",
+      "who": "Week-long crew flying from Atlanta",
+      "from": "ATL",
+      "from_name": "Atlanta",
+      "route": "ATL ⇄ MUC",
+      "dates": "Sat Feb 20 → Sat Feb 27, 2027",
+      "out": "2027-02-20",
+      "back": "2027-02-27",
+      "search_url": "https://www.google.com/travel/flights?q=Flights+from+ATL+to+MUC+on+2027-02-20+through+2027-02-27&curr=USD&hl=en&gl=us",
+      "skyscanner_url": "https://www.skyscanner.com/transport/flights/atla/muc/270220/270227/?adultsv2=1&cabinclass=economy&rtn=1&preferdirects=false",
+      "best": {
+        "price_usd": 1180,
+        "stops": "Nonstop",
+        "airlines": "Delta",
+        "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
+        "depart_time": "6:10 PM",
+        "depart_day": "Saturday, February 20",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "9:00 AM",
+        "arrive_day": "Sunday, February 21",
+        "duration": "8 hr 50 min",
+        "layovers": []
+      },
+      "cheapest": {
+        "price_usd": 917,
+        "stops": "2 stops",
+        "airlines": "JetBlue and Condor",
+        "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
+        "depart_time": "6:15 AM",
+        "depart_day": "Saturday, February 20",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "8:00 AM",
+        "arrive_day": "Sunday, February 21",
+        "duration": "19 hr 45 min",
+        "layovers": [
+          "8 hr in New York",
+          "1 hr 5 min in Frankfurt am Main"
+        ]
+      },
+      "status": "ok",
+      "checked": "2026-12-18 22:44"
+    },
+    {
+      "id": "sea_week",
+      "who": "Week-long crew flying from Seattle",
+      "from": "SEA",
+      "from_name": "Seattle",
+      "route": "SEA ⇄ MUC",
+      "dates": "Fri Feb 19 → Sat Feb 27, 2027",
+      "out": "2027-02-19",
+      "back": "2027-02-27",
+      "search_url": "https://www.google.com/travel/flights?q=Flights+from+SEA+to+MUC+on+2027-02-19+through+2027-02-27&curr=USD&hl=en&gl=us",
+      "skyscanner_url": "https://www.skyscanner.com/transport/flights/seaa/muc/270219/270227/?adultsv2=1&cabinclass=economy&rtn=1&preferdirects=false",
+      "best": {
+        "price_usd": 1025,
+        "stops": "1 stop",
+        "airlines": "Turkish Airlines",
+        "depart_airport": "Seattle-Tacoma International Airport",
+        "depart_time": "7:05 PM",
+        "depart_day": "Friday, February 19",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "9:40 PM",
+        "arrive_day": "Saturday, February 20",
+        "duration": "17 hr 35 min",
+        "layovers": [
+          "2 hr 50 min in Istanbul"
+        ]
+      },
+      "cheapest": {
+        "price_usd": 1025,
+        "stops": "1 stop",
+        "airlines": "Turkish Airlines",
+        "depart_airport": "Seattle-Tacoma International Airport",
+        "depart_time": "7:05 PM",
+        "depart_day": "Friday, February 19",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "9:40 PM",
+        "arrive_day": "Saturday, February 20",
+        "duration": "17 hr 35 min",
+        "layovers": [
+          "2 hr 50 min in Istanbul"
+        ]
+      },
+      "status": "ok",
+      "checked": "2026-12-18 22:44"
+    },
+    {
+      "id": "atl_half",
+      "who": "Half-week crew flying from Atlanta",
+      "from": "ATL",
+      "from_name": "Atlanta",
+      "route": "ATL ⇄ MUC",
+      "dates": "Wed Feb 24 → Sat Feb 27, 2027",
+      "out": "2027-02-24",
+      "back": "2027-02-27",
+      "search_url": "https://www.google.com/travel/flights?q=Flights+from+ATL+to+MUC+on+2027-02-24+through+2027-02-27&curr=USD&hl=en&gl=us",
+      "skyscanner_url": "https://www.skyscanner.com/transport/flights/atla/muc/270224/270227/?adultsv2=1&cabinclass=economy&rtn=1&preferdirects=false",
+      "best": {
+        "price_usd": 905,
+        "stops": "1 stop",
+        "airlines": "Turkish Airlines",
+        "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
+        "depart_time": "9:50 PM",
+        "depart_day": "Wednesday, February 24",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "9:40 PM",
+        "arrive_day": "Thursday, February 25",
+        "duration": "17 hr 50 min",
+        "layovers": [
+          "4 hr 15 min in Istanbul"
+        ]
+      },
+      "cheapest": {
+        "price_usd": 905,
+        "stops": "1 stop",
+        "airlines": "Turkish Airlines",
+        "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
+        "depart_time": "9:50 PM",
+        "depart_day": "Wednesday, February 24",
+        "arrive_airport": "Munich International Airport",
+        "arrive_time": "9:40 PM",
+        "arrive_day": "Thursday, February 25",
+        "duration": "17 hr 50 min",
+        "layovers": [
+          "4 hr 15 min in Istanbul"
+        ]
+      },
+      "status": "ok",
+      "checked": "2026-12-18 22:44"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "mayrhofen",
+      "city": "Mayrhofen",
+      "checkin": "2027-02-21",
+      "checkout": "2027-02-24",
+      "dates": "Sun Feb 21 → Wed Feb 24, 2027",
+      "nights": 3,
+      "people": 4,
+      "rooms": 2,
+      "search_url": "https://www.google.com/travel/search?q=hotels+in+Mayrhofen+Austria+from+February+21+2027+to+February+24+2027&hl=en&gl=us&curr=USD",
+      "booking_url": "https://www.booking.com/searchresults.html?ss=Mayrhofen&dest_id=-1985009&dest_type=city&checkin=2027-02-21&checkout=2027-02-24&group_adults=4&no_rooms=2&group_children=0&lang=en-us&selected_currency=USD",
+      "cheapest": {
+        "name": "Ferienhof Oblasser",
+        "deal": null,
+        "nightly_usd": 159,
+        "stay_total_usd": 523,
+        "rating": 4.6,
+        "reviews": 66,
+        "kind": "",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwiI46nOxt6YAxWq-vIHHTSPAv8QyvcEegUIAxCyAw&qs=MihDaG9JN2NpRS03bV9tX21qQVJvTkwyY3ZNVEZ5YmpSdFkydDVNUkFCOA0&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "sponsored": false,
+        "taxes_included": true,
+        "group_total_usd": 1046,
+        "per_person_usd": 262
+      },
+      "best": {
+        "name": "Hotel - Restaurant Ländenhof",
+        "deal": null,
+        "nightly_usd": 266,
+        "stay_total_usd": 898,
+        "rating": 4.7,
+        "reviews": 470,
+        "kind": "3-star hotel",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwiI46nOxt6YAxWq-vIHHTSPAv8QyvcEegUIAxDnAg&qs=MiRDaGNJeHBENXM0RFVxTTg1R2dzdlp5OHhkR1JuYWpKaWR4QUI4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "sponsored": false,
+        "taxes_included": true,
+        "group_total_usd": 1796,
+        "per_person_usd": 449,
+        "best_rule": "cheapest place rated 4.5+ stars with 100+ reviews"
+      },
+      "runners_up": [
+        {
+          "name": "Frühstückspension Waldeck",
+          "deal": null,
+          "nightly_usd": 223,
+          "stay_total_usd": 757,
+          "rating": 4.7,
+          "reviews": 55,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CB8QyvcEahcKEwio9_XOxt6YAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJ0Noa0kzZlBSM0llQ3dhQVJHZzB2Wnk4eE1YYzBOVE16WW10ckVBRTgNSAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 1514,
+          "per_person_usd": 378
+        },
+        {
+          "name": "Gästehaus Hornegger",
+          "deal": null,
+          "nightly_usd": 224,
+          "stay_total_usd": 761,
+          "rating": 4.9,
+          "reviews": 85,
+          "kind": "3-star hotel",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CDoQyvcEahcKEwio9_XOxt6YAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJkNoZ0kwb2V4eHFQT29wSlJHZ3d2Wnk4eE1YaHRjemRqZEhFUUFROA1IAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 1522,
+          "per_person_usd": 380
+        },
+        {
+          "name": "Landhotel Rauchenwalderhof",
+          "deal": null,
+          "nightly_usd": 229,
+          "stay_total_usd": 776,
+          "rating": 4.7,
+          "reviews": 66,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwiI46nOxt6YAxWq-vIHHTSPAv8QyvcEegUIAxCXAw&qs=MidDaGtJemNXUjlzdTd3Y0ZVR2cwdlp5OHhNV3cyTlY4elpqTnpFQUU4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 1552,
+          "per_person_usd": 388
+        },
+        {
+          "name": "Hotel Maria Theresia",
+          "deal": null,
+          "nightly_usd": 303,
+          "stay_total_usd": 1020,
+          "rating": 3.8,
+          "reviews": 81,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CIoBEMr3BGoXChMIqPf1zsbemAMVAAAAAB0AAAAAEFY&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJENoY0kyb08wbGN1Mmg1Z0ZHZ3N2Wnk4eGRqTnJiSGhqYXhBQjgNSAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 2040,
+          "per_person_usd": 510
+        }
+      ],
+      "places_seen": 19,
+      "status": "ok",
+      "checked": "2026-12-18 22:43"
+    },
+    {
+      "id": "munich",
+      "city": "Munich",
+      "checkin": "2027-02-24",
+      "checkout": "2027-02-27",
+      "dates": "Wed Feb 24 → Sat Feb 27, 2027",
+      "nights": 3,
+      "people": 6,
+      "rooms": 3,
+      "search_url": "https://www.google.com/travel/search?q=hotels+in+Munich+Germany+from+February+24+2027+to+February+27+2027&hl=en&gl=us&curr=USD",
+      "booking_url": "https://www.booking.com/searchresults.html?ss=Munich&dest_id=-1829149&dest_type=city&checkin=2027-02-24&checkout=2027-02-27&group_adults=6&no_rooms=3&group_children=0&lang=en-us&selected_currency=USD",
+      "cheapest": {
+        "name": "Garner Hotel Munich - Messe by IHG",
+        "deal": null,
+        "nightly_usd": 46,
+        "stay_total_usd": 149,
+        "rating": 3.9,
+        "reviews": 826,
+        "kind": "",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CO0CEMr3BGoXChMIyIKVucbemAMVAAAAAB0AAAAAEHM&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJkNoZ0l0ZXlBdDRxY3FxcUhBUm9MTDJjdk1YUm1jREZtZEdNUUFROA1IAA&ap=MAE",
+        "sponsored": false,
+        "taxes_included": true,
+        "group_total_usd": 447,
+        "per_person_usd": 74
+      },
+      "best": {
+        "name": "Hotel Cocoon München Theresienwiese",
+        "deal": "30% less than usual",
+        "nightly_usd": 69,
+        "stay_total_usd": 222,
+        "rating": 4.6,
+        "reviews": 401,
+        "kind": "",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjU1Ku4xt6YAxWYiQMIHdo1CHsQyvcEegQIAxBb&qs=MidDaGtJLVlEQWs3cTZ5ck5IR2cwdlp5OHhNWGRqT0hjME5YQTNFQUU4DQ&ts=CAEaNAoWEhQKCi9tLzAyaDZfNnA6Bk11bmljaBIaEhQKBwjrDxACGBgSBwjrDxACGBsYAzICCAEqBwoFOgNVU0Q",
+        "sponsored": false,
+        "taxes_included": true,
+        "group_total_usd": 666,
+        "per_person_usd": 111,
+        "best_rule": "cheapest place rated 4.5+ stars with 100+ reviews"
+      },
+      "runners_up": [
+        {
+          "name": "Hotel Wallis",
+          "deal": "53% less than usual",
+          "nightly_usd": 47,
+          "stay_total_usd": 150,
+          "rating": 3.9,
+          "reviews": 897,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CIQDEMr3BGoXChMIyIKVucbemAMVAAAAAB0AAAAAEHM&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0ktUFh6X1BpeTV2OXVHZ3N2Wnk4eGRsOTNNV0o2Y1JBQjgNSAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 450,
+          "per_person_usd": 75
+        },
+        {
+          "name": "Hotel Imperial",
+          "deal": "18% less than usual",
+          "nightly_usd": 48,
+          "stay_total_usd": 151,
+          "rating": 3.6,
+          "reviews": 1662,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CKEDEMr3BGoXChMIyIKVucbemAMVAAAAAB0AAAAAEHM&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0kyc3k2bDZYYWdPUmdHZ3N2Wnk4eGRsOTZOM2czWXhBQjgNSAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 453,
+          "per_person_usd": 76
+        },
+        {
+          "name": "Hotel Giesing",
+          "deal": null,
+          "nightly_usd": 49,
+          "stay_total_usd": 157,
+          "rating": 3.4,
+          "reviews": 295,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CLwDEMr3BGoXChMIyIKVucbemAMVAAAAAB0AAAAAEHM&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJkNoZ0lnZXJTMUpfcXlQcUtBUm9MTDJjdk1YUmtOR295WDNnUUFROA1IAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 471,
+          "per_person_usd": 78
+        },
+        {
+          "name": "WunderLocke, Sendling",
+          "deal": "34% less than usual",
+          "nightly_usd": 50,
+          "stay_total_usd": 159,
+          "rating": 4.3,
+          "reviews": 1594,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjU1Ku4xt6YAxWYiQMIHdo1CHsQyvcEegQIAxBA&qs=MidDaGtJNFlfX3BNem0zTzBZR2cwdlp5OHhNVzEzYkRCM2NEVmlFQUU4DQ&ts=CAEaNAoWEhQKCi9tLzAyaDZfNnA6Bk11bmljaBIaEhQKBwjrDxACGBgSBwjrDxACGBsYAzICCAEqBwoFOgNVU0Q",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 477,
+          "per_person_usd": 80
+        }
+      ],
+      "places_seen": 53,
+      "status": "ok",
+      "checked": "2026-12-18 22:42"
+    }
+  ]
+};

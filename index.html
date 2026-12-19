@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munich + Mayrhofen · Feb 2027</title>
+<meta name="description" content="Flights, places to stay and an estimated total for our Munich + Mayrhofen trip, February 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+<style>
+  :root {
+    --ink: #14213d; --muted: #5b6475; --line: #dfe4ec; --bg: #f5f7fa; --card: #ffffff;
+    --blue: #1d5fa8; --blue-soft: #e8f0fa; --green: #1f7a4d; --green-soft: #e6f4ec;
+    --amber: #9a5b00; --amber-soft: #fdf3e1; --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); }
+  a { color: var(--blue); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero { background: linear-gradient(160deg, #0f2747 0%, #1d5fa8 70%, #4b8fd6 100%); color: #fff; padding: 44px 0 64px; position: relative; overflow: hidden; }
+  header.hero svg.peaks { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 70px; }
+  .hero h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 44px); letter-spacing: -0.02em; line-height: 1.1; }
+  .hero p { margin: 0; opacity: .9; max-width: 640px; }
+  .route { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .stop { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+  .stop b { font-weight: 600; }
+  .updated { margin-top: 18px; font-size: 13px; opacity: .8; }
+
+  section { padding: 34px 0 6px; }
+  h2 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .lede { color: var(--muted); margin: 0 0 18px; }
+
+  .controls { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 14px;
+              grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-bottom: 18px; }
+  .ctl label.t { display: block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 6px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; padding: 8px 14px; font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; white-space: nowrap; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+  .ski { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; }
+  .ski select { font: inherit; font-size: 14px; padding: 4px 6px; border-radius: 8px; border: 1px solid var(--line); }
+
+  .grid3 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+  .grid2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .who { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .total { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+  .total small { font-size: 15px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+  table.brk { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 10px; }
+  table.brk td { padding: 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  table.brk td:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 10px; }
+  table.brk .sub { display: block; color: var(--muted); font-size: 12.5px; }
+  .group { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
+  .group .counts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .group input { width: 52px; font: inherit; padding: 4px 6px; border: 1px solid var(--line); border-radius: 8px; text-align: center; }
+  .group .gt { font-size: 15px; } .group .gt b { font-size: 24px; font-variant-numeric: tabular-nums; }
+  .warn { color: var(--amber); font-size: 13px; }
+
+  .opt { border: 1px solid var(--line); border-radius: 12px; padding: 14px; position: relative; }
+  .opt + .opt { margin-top: 12px; }
+  .opt.chosen { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue-soft); }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; letter-spacing: .03em; }
+  .tag.best { background: var(--blue-soft); color: var(--blue); }
+  .tag.cheap { background: var(--green-soft); color: var(--green); }
+  .tag.stale { background: var(--amber-soft); color: var(--amber); }
+  .price { float: right; font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .price small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); text-align: right; }
+  .opt h4 { margin: 8px 0 2px; font-size: 16px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .links { margin-top: 10px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .routeh { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .routeh h3 { margin: 0; font-size: 18px; }
+  details { margin-top: 12px; font-size: 14px; }
+  details summary { cursor: pointer; color: var(--blue); }
+  details ul { margin: 8px 0 0; padding-left: 18px; }
+
+  table.est { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  table.est th, table.est td { text-align: left; padding: 9px 12px; border-top: 1px solid var(--line); }
+  table.est th { background: #eef2f7; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); border-top: 0; }
+  table.est td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; vertical-align: top; }
+  table.est .sub { display: block; color: var(--muted); font-size: 13px; white-space: normal; }
+  .note { background: var(--amber-soft); border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-top: 12px; }
+  .note + .note { margin-top: 8px; }
+  footer { color: var(--muted); font-size: 13px; padding: 30px 0 50px; }
+  .err { color: #a32020; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Munich + Mayrhofen 🏔️🍺</h1>
+    <p>February 2027 · Skiing in the Austrian Alps, then three nights in Munich. Flights, places to stay and what it should cost each of us.</p>
+    <div class="route">
+      <span class="stop"><b>Feb 19–20</b> · fly to Munich</span>
+      <span class="stop"><b>Feb 21–24</b> · Mayrhofen (4 of us)</span>
+      <span class="stop"><b>Feb 24–27</b> · Munich (6 of us)</span>
+      <span class="stop"><b>Feb 27</b> · fly home</span>
+    </div>
+    <div class="updated" id="updated"></div>
+  </div>
+  <svg class="peaks" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 L0 52 L110 20 L190 44 L300 6 L390 40 L470 26 L560 50 L680 10 L760 38 L850 22 L960 48 L1060 14 L1140 36 L1200 28 L1200 70 Z" fill="#f5f7fa"/>
+  </svg>
+</header>
+
+<main class="wrap">
+
+  <section id="cost">
+    <h2>What it'll cost each of us</h2>
+    <p class="lede">An estimate per person, including flights, your share of the rooms, food and getting around. Change the options to see how the total moves.</p>
+
+    <div class="controls">
+      <div class="ctl"><label class="t">Flights</label>
+        <div class="seg" data-key="flight"><button data-v="cheapest">Cheapest</button><button data-v="best">Best</button></div></div>
+      <div class="ctl"><label class="t">Places to stay</label>
+        <div class="seg" data-key="hotel"><button data-v="cheapest">Cheapest</button><button data-v="best">Best</button></div></div>
+      <div class="ctl"><label class="t">Food</label>
+        <div class="seg" data-key="food"><button data-v="budget">Budget</button><button data-v="mid">Mid-range</button><button data-v="splurge">Splurge</button></div></div>
+      <div class="ctl"><label class="t">Skiing in Mayrhofen</label>
+        <div class="ski">
+          <label><input type="checkbox" id="skiOn"> Add lift pass</label>
+          <select id="skiDays" aria-label="Ski days"><option value="1">1 day</option><option value="2" selected>2 days</option><option value="3">3 days</option></select>
+          <label><input type="checkbox" id="rentOn" checked> + rent skis</label>
+        </div></div>
+    </div>
+
+    <div class="grid3" id="people"></div>
+
+    <div class="card group">
+      <div class="counts">
+        <label>From Atlanta, week-long <input type="number" min="0" max="20" id="nAtlWeek" value="2"></label>
+        <label>From Seattle, week-long <input type="number" min="0" max="20" id="nSeaWeek" value="2"></label>
+        <label>From Atlanta, half-week <input type="number" min="0" max="20" id="nAtlHalf" value="2"></label>
+      </div>
+      <div class="gt">Whole group: <b id="groupTotal">–</b></div>
+      <div class="warn" id="groupWarn"></div>
+    </div>
+  </section>
+
+  <section id="flights">
+    <h2>Flights</h2>
+    <p class="lede">Round trip, economy, 1 adult. <b>Best</b> is Google's pick for price and convenience together, and <b>Cheapest</b> is the lowest fare. Prices include taxes and fees.</p>
+    <div class="grid3" id="flightCards"></div>
+  </section>
+
+  <section id="stay">
+    <h2>Places to stay</h2>
+    <p class="lede">Prices are for the whole stay, every room, with taxes and fees, assuming 2 people per room. <b>Cheapest</b> is the lowest price (hostel dorms left out). <b>Best</b> is the cheapest place guests rate 4.5★ or higher with at least 100 reviews.</p>
+    <div class="grid2" id="hotelCards"></div>
+  </section>
+
+  <section id="estimates">
+    <h2>Food and getting around</h2>
+    <p class="lede">These parts are estimates, not scraped prices. Euro amounts are converted at <span id="fx"></span>.</p>
+    <table class="est" id="estTable"></table>
+    <div id="notes"></div>
+  </section>
+
+  <footer>
+    Flight and hotel prices come from Google Flights and Google Hotels for the same searches as our Skyscanner and Booking.com links. Those two sites block automated price checks, so use the links on each card to compare there before booking.
+    Prices change every day, so treat this as a planning guide, not a quote.
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
