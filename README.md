@@ -20,7 +20,7 @@ Booking.com's prices. Each card links back to Skyscanner and Booking.com so you 
 - Food and transport are estimates. Edit the numbers at the top of `app.js`.
 
 ## Refresh the prices
-Prices refresh **automatically every day at 9:00 AM** (or when the Mac next wakes up) from Kyu's Mac, and the
+Prices refresh **automatically every day at 9:00 AM** (or when the Mac next wakes up) from our trip Mac, and the
 site updates a minute later. Checks stop after the trip (Feb 27, 2027). The log is in `scraper/update.log`.
 
 To refresh by hand:
