@@ -387,6 +387,15 @@ def main():
                 time.sleep(8)  # space the searches out
         log("Hotels (Google Hotels):")
         hotels = [scrape_hotel(ctx, h) for h in HOTELS if not only or h["id"] in only]
+        # Google Flights often says "Oops" for back-to-back searches; give failed ones one more go later.
+        failed = [i for i, r in enumerate(flights) if r["status"] != "ok"]
+        if failed:
+            log("Second try for flights that failed:")
+            time.sleep(30)
+            for i in failed:
+                f = next(x for x in FLIGHTS if x["id"] == flights[i]["id"])
+                flights[i] = scrape_flight(ctx, f)
+                time.sleep(15)
         ctx.close()
 
     def keep_old(new, kind):
