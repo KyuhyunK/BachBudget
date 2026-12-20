@@ -405,8 +405,13 @@ def main():
         got.update({r["id"]: r for r in new})
         return [got[o["id"]] for o in order if o["id"] in got]
 
+    fresh = sum(r["status"] == "ok" for r in flights + hotels)
+    if fresh == 0:  # nothing worked: keep the old file (and its old "last checked" time) untouched
+        log("\nEvery search failed this time, so data.js was left as it was.")
+        sys.exit(1)
+
     data = {
-        "updated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "updated": dt.datetime.now().astimezone().isoformat(timespec="minutes"),  # includes time zone
         "eur_usd": eur_to_usd() or old.get("eur_usd") or 1.17,
         "flights": merge([keep_old(f, "flights") for f in flights], old.get("flights", []), FLIGHTS),
         "hotels": merge([keep_old(h, "hotels") for h in hotels], old.get("hotels", []), HOTELS),

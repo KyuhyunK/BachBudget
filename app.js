@@ -244,7 +244,7 @@ $("#rentOn").addEventListener("change", (e) => { state.rent = e.target.checked; 
 ["#nAtlWeek", "#nSeaWeek", "#nAtlHalf"].forEach((id) => $(id).addEventListener("input", renderPeople));
 
 if (D.updated) {
-  const d = new Date(D.updated.replace(" ", "T"));
+  const d = new Date(D.updated.includes("T") ? D.updated : D.updated.replace(" ", "T"));
   $("#updated").textContent = "Prices last checked " + d.toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" });
 }
 if (!window.TRIP_DATA) $("#updated").textContent = "No price data yet. Run ./update.sh";

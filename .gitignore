@@ -3,3 +3,4 @@ scraper/.chrome-profile/
 scraper/debug/
 __pycache__/
 .DS_Store
+scraper/update.log

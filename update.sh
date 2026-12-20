@@ -4,6 +4,17 @@
 #         ./update.sh --headless (same, without showing the window)
 set -e
 cd "$(dirname "$0")"
+echo "=== $(date '+%Y-%m-%d %H:%M') ==="
+
+if [ "$(date +%Y%m%d)" -gt 20270227 ]; then
+  echo "The trip is over, so prices are no longer checked."
+  exit 0
+fi
+
+# pick up anything changed on GitHub first, so the push below can't be rejected
+if git remote get-url origin >/dev/null 2>&1; then
+  git pull -q --rebase --autostash || echo "(could not pull from GitHub; continuing)"
+fi
 
 if [ ! -x .venv/bin/python ]; then
   echo "First run: installing the scraper (about 150 MB)..."
