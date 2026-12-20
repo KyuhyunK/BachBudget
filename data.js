@@ -1,5 +1,5 @@
 window.TRIP_DATA = {
-  "updated": "2026-12-19T21:21-05:00",
+  "updated": "2026-12-20T18:06-05:00",
   "eur_usd": 1.0704,
   "flights": [
     {
@@ -27,22 +27,23 @@ window.TRIP_DATA = {
         "layovers": []
       },
       "cheapest": {
-        "price_usd": 945,
-        "stops": "1 stop",
-        "airlines": "Turkish Airlines",
+        "price_usd": 917,
+        "stops": "2 stops",
+        "airlines": "JetBlue and Condor",
         "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
-        "depart_time": "9:50 PM",
+        "depart_time": "6:15 AM",
         "depart_day": "Saturday, February 20",
         "arrive_airport": "Munich International Airport",
-        "arrive_time": "9:40 PM",
+        "arrive_time": "8:00 AM",
         "arrive_day": "Sunday, February 21",
-        "duration": "17 hr 50 min",
+        "duration": "19 hr 45 min",
         "layovers": [
-          "4 hr 15 min in Istanbul"
+          "8 hr in New York",
+          "1 hr 5 min in Frankfurt am Main"
         ]
       },
       "status": "ok",
-      "checked": "2026-12-19 21:21"
+      "checked": "2026-12-20 18:06"
     },
     {
       "id": "sea_week",
@@ -85,9 +86,8 @@ window.TRIP_DATA = {
           "2 hr 50 min in Istanbul"
         ]
       },
-      "status": "stale",
-      "checked": "2026-12-18 22:44",
-      "error": "no flight results showed up (Google may have changed the page)"
+      "status": "ok",
+      "checked": "2026-12-20 18:06"
     },
     {
       "id": "atl_half",
@@ -130,9 +130,8 @@ window.TRIP_DATA = {
           "4 hr 15 min in Istanbul"
         ]
       },
-      "status": "stale",
-      "checked": "2026-12-18 22:44",
-      "error": "no flight results showed up (Google may have changed the page)"
+      "status": "ok",
+      "checked": "2026-12-20 18:06"
     }
   ],
   "hotels": [
@@ -155,7 +154,7 @@ window.TRIP_DATA = {
         "rating": 4.6,
         "reviews": 66,
         "kind": "",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwip9aeJ9uCYAxVs-_IHHYJnKtcQyvcEegUIAxDlAg&qs=MihDaG9JN2NpRS03bV9tX21qQVJvTkwyY3ZNVEZ5YmpSdFkydDVNUkFCOA0&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjyi_3Qi-OYAxXFhwMIHcxuFAUQyvcEegUIAxDjAg&qs=MihDaG9JN2NpRS03bV9tX21qQVJvTkwyY3ZNVEZ5YmpSdFkydDVNUkFCOA0&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
         "sponsored": false,
         "taxes_included": true,
         "group_total_usd": 1046,
@@ -169,7 +168,7 @@ window.TRIP_DATA = {
         "rating": 4.7,
         "reviews": 470,
         "kind": "3-star hotel",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwip9aeJ9uCYAxVs-_IHHYJnKtcQyvcEegUIAxDOAg&qs=MiRDaGNJeHBENXM0RFVxTTg1R2dzdlp5OHhkR1JuYWpKaWR4QUI4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjyi_3Qi-OYAxXFhwMIHcxuFAUQyvcEegUIAxDMAg&qs=MiRDaGNJeHBENXM0RFVxTTg1R2dzdlp5OHhkR1JuYWpKaWR4QUI4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
         "sponsored": false,
         "taxes_included": true,
         "group_total_usd": 1796,
@@ -185,7 +184,7 @@ window.TRIP_DATA = {
           "rating": 4.8,
           "reviews": 56,
           "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CB8QyvcEahcKEwjA2YmK9uCYAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJ0Noa0kzZlBSM0llQ3dhQVJHZzB2Wnk4eE1YYzBOVE16WW10ckVBRTgNSAA&ap=MAE",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CB8QyvcEahcKEwjQi-nRi-OYAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJ0Noa0kzZlBSM0llQ3dhQVJHZzB2Wnk4eE1YYzBOVE16WW10ckVBRTgNSAA&ap=MAE",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 1514,
@@ -199,7 +198,7 @@ window.TRIP_DATA = {
           "rating": 4.9,
           "reviews": 85,
           "kind": "3-star hotel",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwip9aeJ9uCYAxVs-_IHHYJnKtcQyvcEegUIAxDFAw&qs=MiZDaGdJMG9leHhxUE9vcEpSR2d3dlp5OHhNWGh0Y3pkamRIRVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjyi_3Qi-OYAxXFhwMIHcxuFAUQyvcEegUIAxDDAw&qs=MiZDaGdJMG9leHhxUE9vcEpSR2d3dlp5OHhNWGh0Y3pkamRIRVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 1522,
@@ -213,7 +212,7 @@ window.TRIP_DATA = {
           "rating": 3.8,
           "reviews": 81,
           "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CG8QyvcEahcKEwjA2YmK9uCYAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJENoY0kyb08wbGN1Mmg1Z0ZHZ3N2Wnk4eGRqTnJiSGhqYXhBQjgNSAA&ap=MAE",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CG8QyvcEahcKEwjQi-nRi-OYAxUAAAAAHQAAAAAQVg&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJENoY0kyb08wbGN1Mmg1Z0ZHZ3N2Wnk4eGRqTnJiSGhqYXhBQjgNSAA&ap=MAE",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 2040,
@@ -227,16 +226,16 @@ window.TRIP_DATA = {
           "rating": 4.4,
           "reviews": 253,
           "kind": "4-star hotel",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwip9aeJ9uCYAxVs-_IHHYJnKtcQyvcEegUIAxCxAg&qs=MiZDaGdJaTltZXRxQ1N5dlBpQVJvTEwyY3ZNWFJtTW5kdGNHWVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjyi_3Qi-OYAxXFhwMIHcxuFAUQyvcEegUIAxCvAg&qs=MiZDaGdJaTltZXRxQ1N5dlBpQVJvTEwyY3ZNWFJtTW5kdGNHWVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 2090,
           "per_person_usd": 522
         }
       ],
-      "places_seen": 17,
+      "places_seen": 18,
       "status": "ok",
-      "checked": "2026-12-19 21:21"
+      "checked": "2026-12-20 18:06"
     },
     {
       "id": "munich",
@@ -250,72 +249,44 @@ window.TRIP_DATA = {
       "search_url": "https://www.google.com/travel/search?q=hotels+in+Munich+Germany+from+February+24+2027+to+February+27+2027&hl=en&gl=us&curr=USD",
       "booking_url": "https://www.booking.com/searchresults.html?ss=Munich&dest_id=-1829149&dest_type=city&checkin=2027-02-24&checkout=2027-02-27&group_adults=6&no_rooms=3&group_children=0&lang=en-us&selected_currency=USD",
       "cheapest": {
-        "name": "Hotel Tessin",
+        "name": "Hotel Imperial",
         "deal": null,
-        "nightly_usd": 45,
-        "stay_total_usd": 144,
-        "rating": 4.4,
-        "reviews": 241,
+        "nightly_usd": 46,
+        "stay_total_usd": 146,
+        "rating": 3.6,
+        "reviews": 1664,
         "kind": "",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CNoCEMr3BGoXChMIkM-snfbgmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0lpT2FHbmRDdDhNOXpHZ3N2Wnk4eGRHaDBNR1owY1JBQjgNSAA&ap=MAE",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CPkCEMr3BGoXChMI-M3P6IvjmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0kyc3k2bDZYYWdPUmdHZ3N2Wnk4eGRsOTZOM2czWXhBQjgNSAA&ap=MAE",
         "sponsored": false,
         "taxes_included": true,
-        "group_total_usd": 432,
-        "per_person_usd": 72
+        "group_total_usd": 438,
+        "per_person_usd": 73
       },
       "best": {
-        "name": "gambino hotel CINCINNATI",
-        "deal": null,
-        "nightly_usd": 55,
-        "stay_total_usd": 202,
-        "rating": 4.5,
-        "reviews": 1508,
-        "kind": "INN",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CM4CEMr3BGoYChMIkM-snfbgmAMVAAAAAB0AAAAAEMAB&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAESBENCST0yJ0Noa0lwN0Rsa2JTVy12TUZHZzB2Wnk4eE1XUjRPR3M1TVcxMkVBRTgNSAA&ap=MAE",
+        "name": "Hotel Cocoon München Theresienwiese",
+        "deal": "27% less than usual",
+        "nightly_usd": 69,
+        "stay_total_usd": 222,
+        "rating": 4.6,
+        "reviews": 404,
+        "kind": "",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwjU1tXni-OYAxV8xvIHHX7uEzwQyvcEegQIAxBY&qs=MidDaGtJLVlEQWs3cTZ5ck5IR2cwdlp5OHhNWGRqT0hjME5YQTNFQUU4DQ&ts=CAEaNAoWEhQKCi9tLzAyaDZfNnA6Bk11bmljaBIaEhQKBwjrDxACGBgSBwjrDxACGBsYAzICCAEqBwoFOgNVU0Q",
         "sponsored": false,
         "taxes_included": true,
-        "group_total_usd": 606,
-        "per_person_usd": 101,
+        "group_total_usd": 666,
+        "per_person_usd": 111,
         "best_rule": "cheapest place rated 4.5+ stars with 100+ reviews"
       },
       "runners_up": [
         {
-          "name": "Hotel Imperial",
-          "deal": "20% less than usual",
-          "nightly_usd": 46,
-          "stay_total_usd": 148,
-          "rating": 3.6,
-          "reviews": 1663,
-          "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CPUCEMr3BGoXChMIkM-snfbgmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0kyc3k2bDZYYWdPUmdHZ3N2Wnk4eGRsOTZOM2czWXhBQjgNSAA&ap=MAE",
-          "sponsored": false,
-          "taxes_included": true,
-          "group_total_usd": 444,
-          "per_person_usd": 74
-        },
-        {
-          "name": "Garner Hotel Munich - Messe by IHG",
-          "deal": null,
-          "nightly_usd": 46,
-          "stay_total_usd": 148,
-          "rating": 3.9,
-          "reviews": 826,
-          "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CJADEMr3BGoXChMIkM-snfbgmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJkNoZ0l0ZXlBdDRxY3FxcUhBUm9MTDJjdk1YUm1jREZtZEdNUUFROA1IAA&ap=MAE",
-          "sponsored": false,
-          "taxes_included": true,
-          "group_total_usd": 444,
-          "per_person_usd": 74
-        },
-        {
           "name": "Hotel Wallis",
-          "deal": "53% less than usual",
+          "deal": null,
           "nightly_usd": 47,
           "stay_total_usd": 150,
           "rating": 3.9,
           "reviews": 897,
           "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CKcDEMr3BGoXChMIkM-snfbgmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0ktUFh6X1BpeTV2OXVHZ3N2Wnk4eGRsOTNNV0o2Y1JBQjgNSAA&ap=MAE",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CJADEMr3BGoXChMI-M3P6IvjmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJENoY0ktUFh6X1BpeTV2OXVHZ3N2Wnk4eGRsOTNNV0o2Y1JBQjgNSAA&ap=MAE",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 450,
@@ -329,16 +300,44 @@ window.TRIP_DATA = {
           "rating": 3.8,
           "reviews": 1243,
           "kind": "1-star hotel",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CMQDEMr3BGoXChMIkM-snfbgmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJ0Noa0lzZVNGbEtENy12SEJBUm9NTDJjdk1URjRaSGMwZERKdEVBRTgNSAA&ap=MAE",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CKkDEMr3BGoXChMI-M3P6IvjmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJ0Noa0lzZVNGbEtENy12SEJBUm9NTDJjdk1URjRaSGMwZERKdEVBRTgNSAA&ap=MAE",
           "sponsored": false,
           "taxes_included": true,
           "group_total_usd": 468,
           "per_person_usd": 78
+        },
+        {
+          "name": "Hotel Giesing",
+          "deal": null,
+          "nightly_usd": 49,
+          "stay_total_usd": 157,
+          "rating": 3.4,
+          "reviews": 295,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CMMDEMr3BGoXChMI-M3P6IvjmAMVAAAAAB0AAAAAEHE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAEyJkNoZ0lnZXJTMUpfcXlQcUtBUm9MTDJjdk1YUmtOR295WDNnUUFROA1IAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 471,
+          "per_person_usd": 78
+        },
+        {
+          "name": "Hotel am Sendlinger Tor",
+          "deal": null,
+          "nightly_usd": 53,
+          "stay_total_usd": 167,
+          "rating": 3.1,
+          "reviews": 1090,
+          "kind": "",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Munich%20Germany%20from%20February%2024%202027%20to%20February%2027%202027&hl=en&gl=us&curr=USD&ved=0CGsQyvcEahgKEwj4zc_oi-OYAxUAAAAAHQAAAAAQwgE&ts=CAESCgoCCAMKAggDEAAaNgoYEhQKCi9tLzAyaDZfNnA6Bk11bmljaBoAEhoSFAoHCOsPEAIYGBIHCOsPEAIYGxgDMgIIASoTCgsoAzoDVVNEYgIIARoAIgIYAQ&qs=CAESBENCST0yJENoY0l0X3ZMNzdUMXhaNWFHZ3N2Wnk4eGQyczBZekUwY3hBQjgNSAA&ap=MAE",
+          "sponsored": false,
+          "taxes_included": true,
+          "group_total_usd": 501,
+          "per_person_usd": 84
         }
       ],
-      "places_seen": 54,
+      "places_seen": 52,
       "status": "ok",
-      "checked": "2026-12-19 21:21"
+      "checked": "2026-12-20 18:06"
     }
   ]
 };
