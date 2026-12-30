@@ -1,6 +1,6 @@
 window.TRIP_DATA = {
-  "updated": "2026-12-28T10:21-05:00",
-  "eur_usd": 1.0677,
+  "updated": "2026-12-30T09:48-05:00",
+  "eur_usd": 1.0662,
   "flights": [
     {
       "id": "atl_week",
@@ -14,20 +14,22 @@ window.TRIP_DATA = {
       "search_url": "https://www.google.com/travel/flights?q=Flights+from+ATL+to+MUC+on+2027-02-20+through+2027-02-27&curr=USD&hl=en&gl=us",
       "skyscanner_url": "https://www.skyscanner.com/transport/flights/atla/muc/270220/270227/?adultsv2=1&cabinclass=economy&rtn=1&preferdirects=false",
       "best": {
-        "price_usd": 1180,
-        "stops": "Nonstop",
-        "airlines": "Delta",
+        "price_usd": 945,
+        "stops": "1 stop",
+        "airlines": "Turkish Airlines",
         "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
-        "depart_time": "6:10 PM",
+        "depart_time": "9:50 PM",
         "depart_day": "Saturday, February 20",
         "arrive_airport": "Munich International Airport",
-        "arrive_time": "9:00 AM",
+        "arrive_time": "9:40 PM",
         "arrive_day": "Sunday, February 21",
-        "duration": "8 hr 50 min",
-        "layovers": []
+        "duration": "17 hr 50 min",
+        "layovers": [
+          "4 hr 15 min in Istanbul"
+        ]
       },
       "cheapest": {
-        "price_usd": 893,
+        "price_usd": 894,
         "stops": "2 stops",
         "airlines": "JetBlue and Condor",
         "depart_airport": "Hartsfield-Jackson Atlanta International Airport",
@@ -43,7 +45,7 @@ window.TRIP_DATA = {
         ]
       },
       "status": "ok",
-      "checked": "2026-12-28 10:21"
+      "checked": "2026-12-30 09:48"
     },
     {
       "id": "sea_week",
@@ -133,7 +135,7 @@ window.TRIP_DATA = {
       },
       "status": "stale",
       "checked": "2026-12-20 18:06",
-      "error": "Page.goto: net::ERR_NETWORK_CHANGED at https://www.google.com/travel/flights?q=Flights+from+ATL+to+MUC+on+2027-02-24+through+2027-02-27&curr=USD&hl=en&gl=us\nCall log:\n  - navigating to \"https://www.google.com/travel/flights?q=Flights+from+ATL+to+MUC+on+2027-02-24+through+2027-02-27&curr=USD&hl=en&gl"
+      "error": "no flight results showed up (Google may have changed the page)"
     }
   ],
   "hotels": [
@@ -151,94 +153,93 @@ window.TRIP_DATA = {
       "cheapest": {
         "name": "Ferienhof Oblasser",
         "deal": null,
-        "nightly_usd": 160,
-        "stay_total_usd": 525,
+        "nightly_usd": 158,
+        "stay_total_usd": 520,
         "rating": 4.6,
         "reviews": 66,
         "kind": "",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwicxLXi--yYAxW1iAMIHZQQLk0QyvcEegUIAxDKAg&qs=MihDaG9JN2NpRS03bV9tX21qQVJvTkwyY3ZNVEZ5YmpSdFkydDVNUkFCOA0&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwi72674rPuYAxWW2vIHHVMoKEYQyvcEegUIAxDKAg&qs=MihDaG9JN2NpRS03bV9tX21qQVJvTkwyY3ZNVEZ5YmpSdFkydDVNUkFCOA0&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
         "sponsored": false,
         "taxes_included": true,
-        "group_total_usd": 1050,
-        "per_person_usd": 262
+        "group_total_usd": 1040,
+        "per_person_usd": 260
       },
       "best": {
-        "name": "Gut Stiluppe - Good Life Hotel",
+        "name": "Hotel Pramstraller",
         "deal": null,
-        "nightly_usd": 348,
-        "stay_total_usd": 1147,
-        "rating": 4.6,
-        "reviews": 445,
+        "nightly_usd": 332,
+        "stay_total_usd": 1115,
+        "rating": 4.8,
+        "reviews": 288,
         "kind": "4-star hotel",
-        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwicxLXi--yYAxW1iAMIHZQQLk0QyvcEegUIAxD7AQ&qs=MidDaGtJaGRpbm85VEhvcTJQQVJvTUwyY3ZNVEY0T1d0MlptWm5FQUU4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+        "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwi72674rPuYAxWW2vIHHVMoKEYQyvcEegUIAxCyAQ&qs=MiZDaGdJcUxXV3NJbkpzZm1uQVJvTEwyY3ZNWFJxYUhkb09HUVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
         "sponsored": false,
         "taxes_included": true,
-        "group_total_usd": 2294,
-        "per_person_usd": 574,
+        "group_total_usd": 2230,
+        "per_person_usd": 558,
         "best_rule": "cheapest place rated 4.5+ stars with 100+ reviews"
       },
       "runners_up": [
         {
           "name": "Frühstückspension Waldeck",
           "deal": null,
-          "nightly_usd": 224,
-          "stay_total_usd": 760,
+          "nightly_usd": 222,
+          "stay_total_usd": 752,
           "rating": 4.8,
-          "reviews": 56,
+          "reviews": 57,
           "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwicxLXi--yYAxW1iAMIHZQQLk0QyvcEegUIAxDWAw&qs=MidDaGtJM2ZQUjNJZUN3YUFSR2cwdlp5OHhNWGMwTlRNelltdHJFQUU4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwi72674rPuYAxWW2vIHHVMoKEYQyvcEegUIAxC9Aw&qs=MidDaGtJM2ZQUjNJZUN3YUFSR2cwdlp5OHhNWGMwTlRNelltdHJFQUU4DQ&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
           "sponsored": false,
           "taxes_included": true,
-          "group_total_usd": 1520,
-          "per_person_usd": 380
+          "group_total_usd": 1504,
+          "per_person_usd": 376
         },
         {
           "name": "Gästehaus Hornegger",
           "deal": null,
-          "nightly_usd": 225,
-          "stay_total_usd": 764,
+          "nightly_usd": 223,
+          "stay_total_usd": 756,
           "rating": 4.9,
           "reviews": 85,
           "kind": "3-star hotel",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwicxLXi--yYAxW1iAMIHZQQLk0QyvcEegUIAxCqAw&qs=MiZDaGdJMG9leHhxUE9vcEpSR2d3dlp5OHhNWGh0Y3pkamRIRVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwi72674rPuYAxWW2vIHHVMoKEYQyvcEegUIAxD6Ag&qs=MiZDaGdJMG9leHhxUE9vcEpSR2d3dlp5OHhNWGh0Y3pkamRIRVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
           "sponsored": false,
           "taxes_included": true,
-          "group_total_usd": 1528,
-          "per_person_usd": 382
+          "group_total_usd": 1512,
+          "per_person_usd": 378
         },
         {
           "name": "Hotel Maria Theresia",
           "deal": null,
-          "nightly_usd": 304,
-          "stay_total_usd": 1023,
+          "nightly_usd": 301,
+          "stay_total_usd": 1014,
           "rating": 3.8,
           "reviews": 81,
           "kind": "",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CFQQyvcEahcKEwjw7sXj--yYAxUAAAAAHQAAAAAQUw&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJENoY0kyb08wbGN1Mmg1Z0ZHZ3N2Wnk4eGRqTnJiSGhqYXhBQjgNSAA&ap=MAE",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=0CFQQyvcEahcKEwjA85X5rPuYAxUAAAAAHQAAAAAQVQ&ts=CAESCgoCCAMKAggDEAAaOAoaEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuGgASGhIUCgcI6w8QAhgVEgcI6w8QAhgYGAMyAggBKg8KBygDOgNVU0QaACICGAE&qs=CAEyJENoY0kyb08wbGN1Mmg1Z0ZHZ3N2Wnk4eGRqTnJiSGhqYXhBQjgNSAA&ap=MAE",
           "sponsored": false,
           "taxes_included": true,
-          "group_total_usd": 2046,
-          "per_person_usd": 512
+          "group_total_usd": 2028,
+          "per_person_usd": 507
         },
         {
           "name": "Hotel Alpenhof Kristall",
           "deal": null,
-          "nightly_usd": 312,
-          "stay_total_usd": 1049,
+          "nightly_usd": 309,
+          "stay_total_usd": 1039,
           "rating": 4.4,
-          "reviews": 253,
+          "reviews": 252,
           "kind": "4-star hotel",
-          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwicxLXi--yYAxW1iAMIHZQQLk0QyvcEegUIAxCtAg&qs=MiZDaGdJaTltZXRxQ1N5dlBpQVJvTEwyY3ZNWFJtTW5kdGNHWVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
+          "link": "https://www.google.com/travel/search?q=hotels%20in%20Mayrhofen%20Austria%20from%20February%2021%202027%20to%20February%2024%202027&hl=en&gl=us&curr=USD&ved=2ahUKEwi72674rPuYAxWW2vIHHVMoKEYQyvcEegUIAxCtAg&qs=MiZDaGdJaTltZXRxQ1N5dlBpQVJvTEwyY3ZNWFJtTW5kdGNHWVFBUTgN&ts=CAEaNgoYEhYKCS9tLzA0Y3FzejoJTWF5cmhvZmVuEhoSFAoHCOsPEAIYFRIHCOsPEAIYGBgDMgIIASoHCgU6A1VTRA",
           "sponsored": false,
           "taxes_included": true,
-          "group_total_usd": 2098,
-          "per_person_usd": 524
+          "group_total_usd": 2078,
+          "per_person_usd": 520
         }
       ],
-      "places_seen": 18,
-      "status": "stale",
-      "checked": "2026-12-24 16:21",
-      "error": "Page.goto: net::ERR_NETWORK_CHANGED at https://www.google.com/travel/search?q=hotels+in+Mayrhofen+Austria+from+February+21+2027+to+February+24+2027&hl=en&gl=us&curr=USD\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=hotels+in+Mayrhofen+Austria+from+February+21+2027+to+February+2"
+      "places_seen": 17,
+      "status": "ok",
+      "checked": "2026-12-30 09:48"
     },
     {
       "id": "munich",
@@ -339,8 +340,9 @@ window.TRIP_DATA = {
         }
       ],
       "places_seen": 55,
-      "status": "ok",
-      "checked": "2026-12-28 10:21"
+      "status": "stale",
+      "checked": "2026-12-28 10:21",
+      "error": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=hotels+in+Munich+Germany+from+February+24+2027+to+February+27+2027&hl=en&gl=us&curr=USD\", waiting until \"domcontentloaded\"\n"
     }
   ]
 };
